@@ -11,7 +11,7 @@ import requests
 from dotenv import find_dotenv, load_dotenv
 
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
-DEFAULT_MODEL = "anthropic/claude-opus-5-5"
+DEFAULT_MODEL = "anthropic/claude-opus-5.5"
 
 
 
