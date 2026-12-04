@@ -1,17 +1,18 @@
-"""Thin OpenRouter client. Text in, text (or parsed JSON) out."""
+"""Thin OpenRouter client: text in, text (or parsed JSON) out."""
+
+from __future__ import annotations
 
 import json
 import os
 import re
-from pathlib import Path
+from typing import Any
 
 import requests
-from dotenv import load_dotenv
+from dotenv import find_dotenv, load_dotenv
 
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 DEFAULT_MODEL = "anthropic/claude-opus-5-5"
 
-load_dotenv(Path(__file__).parent / ".env")
 
 
 class LLMError(RuntimeError):
@@ -19,7 +20,10 @@ class LLMError(RuntimeError):
 
 
 class OpenRouter:
-    def __init__(self, model=None, temperature=1.0, timeout=120):
+    """Minimal chat-completions client for https://openrouter.ai."""
+
+    def __init__(self, model: str | None = None, temperature: float = 1.0, timeout: int = 120):
+        load_dotenv(find_dotenv(usecwd=True))
         self.key = os.environ.get("OPENROUTER_API_KEY")
         if not self.key:
             raise LLMError("OPENROUTER_API_KEY not set (put it in .env)")
@@ -27,7 +31,7 @@ class OpenRouter:
         self.temperature = temperature
         self.timeout = timeout
 
-    def chat(self, system, user, temperature=None):
+    def chat(self, system: str, user: str, temperature: float | None = None) -> str:
         resp = requests.post(
             API_URL,
             headers={
@@ -52,8 +56,14 @@ class OpenRouter:
         except (KeyError, IndexError, ValueError) as e:
             raise LLMError(f"Unexpected response shape: {resp.text[:300]}") from e
 
-    def chat_json(self, system, user, temperature=None):
-        """Ask for JSON; retry once with a nudge if parsing fails."""
+    def chat_json(
+        self, system: str, user: str, temperature: float | None = None, stage: str = ""
+    ) -> Any:
+        """Ask for JSON; retry once with a nudge if parsing fails.
+
+        ``stage`` names the workshop step; the real client ignores it, the
+        offline fake uses it to pick a canned reply.
+        """
         system = system + "\n\nRespond with ONLY valid JSON. No prose, no code fences."
         text = self.chat(system, user, temperature)
         try:
@@ -67,7 +77,8 @@ class OpenRouter:
             return extract_json(text)
 
 
-def extract_json(text):
+def extract_json(text: str) -> Any:
+    """Parse JSON from model output, tolerating code fences and stray prose."""
     text = text.strip()
     fence = re.search(r"```(?:json)?\s*(.*?)```", text, re.S)
     if fence:
