@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 .venv/
 jokes.md
+.pytest_cache/
+*.egg-info/
