@@ -20,6 +20,74 @@ LLMs are good at code because we keep handing them requirements as we go. With a
 
 The final joke is added to `jokes.md`. The whole session (premise, bans, lists and every rating) is saved to `sessions/<timestamp>.json`.
 
+## A real session
+
+This is a real run by the author with the default model. It is unedited except that the premise is lightly tidied and one name the model invented is redacted. The full log is in [`examples/kids-morning-wake-up.json`](examples/kids-morning-wake-up.json).
+
+**1. Premise.** Topic: *kids are really annoying and we all know it*. Take: *we raise them like they're precious, but really they're just super annoying*. True details: *they need to be woken up every morning or they won't make it to school; they don't care what we're doing if they need something; when we talk about our kids it's never the annoying stuff.* Audience: parents.
+
+**2. Banned.** These were 10 hacks, including:
+> You can't even go to the bathroom alone · Bedtime takes three hours: one more glass of water… · Before kids I was a person; now I'm a snack dispenser and Uber driver · Stepping on a LEGO barefoot in the dark
+
+**3. Handles: *the morning wake-up* × *the curated kid brag*.** Starred from the association lists:
+> second wake-up, same kid · the 6:45 alarm you set for them · standing in the doorway saying their full name · Eggo waffle going cold on the plate · the yelling-up-the-stairs voice · Honor roll bumper sticker · "He's just so curious" · "He's an old soul"
+
+**4. Chosen setup.**
+> My son has a 6:45 alarm. I set it. I hear it. I turn it off. So technically, it's working.
+
+*Assumption:* the alarm exists to wake the kid. *Connector:* "working".
+
+**5. Punchline storm.** Here are the 2s from 25 swings (nothing got a 3 on the first pass):
+
+| Rating | Mechanism | Joke |
+|---|---|---|
+| 2 | reinterpretation | …So technically, it's working. It's my alarm. He's just the room I keep it in. |
+| 2 | reversal | My son has a 6:45 alarm. Sleeps right through it. But if I open a bag of Doritos three floors down, he's standing behind me before the bag finishes crinkling. |
+| 2 | act-out | …I go to his doorway with the yelling-up-the-stairs voice, except I'm already upstairs. So it's just yelling. "[FULL NAME]. The BUS. Is a REAL THING." |
+| 2 | misdirection | …I gently whisper, "Good morning, sweetheart," and then I go back to bed, because it's Saturday and I just like reminding him how it feels. |
+| 2 | link | …When people ask about him, I say, "He's an old soul." Meaning he's impossible to wake and he yells at me about the thermostat. |
+
+The model's own "best" reading of the setup got a **0**: *"It works like a smoke detector. It alerts the adult. The kid stays on fire."* This is why a human does the judging.
+
+<details>
+<summary>All 25 with ratings</summary>
+
+| | Mechanism | Joke |
+|---|---|---|
+| 2 | reinterpretation | It's my alarm. He's just the room I keep it in. |
+| 0 | reinterpretation | It works like a smoke detector. It alerts the adult. The kid stays on fire. |
+| 1 | reinterpretation | Its job was never to wake him. Its job is to start the seven-minute countdown to me in his doorway saying his middle name. |
+| 0 | reinterpretation | It's a baby monitor, but for whether I've given up yet. |
+| 1 | exaggeration | I hear it from the kitchen. I hear it from the shower. My neighbor hears it. His dog hears it. The kid has a dream where a duck honks politely. |
+| 1 | exaggeration | It's an air raid siren now. A town in Ohio evacuated. He rolled over and said, "Five more minutes," to a fireman. |
+| 1 | exaggeration | I've had it go off 4,000 mornings. He's heard it twice, and one of those was a dream about an alarm. |
+| 0 | reversal | It's not his alarm clock. I'm his alarm clock. The phone is my alarm clock for being his alarm clock. |
+| 1 | reversal | Basically I work for him. Unpaid, no benefits, and every morning the boss comes in at 7:20 and complains about the waffle. |
+| 2 | reversal | Sleeps right through it. But if I open a bag of Doritos three floors down, he's standing behind me before the bag finishes crinkling. |
+| 1 | reversal | Can't hear it. Can't hear me. But when I'm finally sitting on the toilet with my phone, his ears could pick up a whisper from a submarine. |
+| 0 | specificity | The snooze button on my phone is worn smooth and his is still shiny. |
+| 0 | specificity | The ringtone is called "Radar." I picked it in 2019. I hear it at the grocery store and I start walking up the stairs. |
+| 0 | specificity | By 7:12 his Eggo is cold, his bus is at the Hendersons', and I've used his full name, his middle name, and the name of the lawyer I'll call. |
+| 0 | rule of three | 6:45, the alarm. 6:52, the second wake-up. 7:03, the voice I last used on a guy who rear-ended me. |
+| 1 | rule of three | I tried a gentle chime, a sunrise lamp, and opening his door just to stand there and breathe like his conscience. |
+| 0 | act-out | "Beep beep beep. Hey, Dad. Not you, I know. Can you get him?" |
+| 2 | act-out | …except I'm already upstairs. So it's just yelling. "[FULL NAME]. The BUS. Is a REAL THING." |
+| 1 | act-out | "I'm UP." He's not up. That's a recording he does in his sleep, like a hostage. |
+| 2 | misdirection | I gently whisper, "Good morning, sweetheart," and then I go back to bed, because it's Saturday and I just like reminding him how it feels. |
+| 0 | misdirection | A 6:45 alarm, a gold-star chart, and an honor roll bumper sticker. Two of those wake up on time, and neither is a person. |
+| 2 | link | "He's an old soul." Meaning he's impossible to wake and he yells at me about the thermostat. |
+| 1 | link | Other parents say, "He's just so curious." Mine's curious too. Every morning he's curious how many times I'll come back. |
+| 1 | link | I want a bumper sticker that says "My Child Was Woken Up Four Times So He Could Be On This Honor Roll." |
+| 1 | link | At the school pickup line I tell the other moms, "He's so independent." He is. He's independent of the clock. |
+
+</details>
+
+**6–7. Polish.** The Doritos reversal went to polish. Here is the final bit:
+
+> 6:45, his alarm screams. My son doesn't move. 6:46, I open Doritos three floors down. He's behind me, asking if they're Nacho Cheese.
+
+The tool supplied the material. A person supplied the premise, the details, the taste and the final edit.
+
 ## Install
 
 Requires Python 3.10+ and an [OpenRouter](https://openrouter.ai/keys) API key.

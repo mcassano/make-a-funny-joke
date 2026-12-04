@@ -1,0 +1,293 @@
+{
+  "topic": "kids are really annoying and we all know it",
+  "attitude": "we go about raising them treating me like they are precious but in reality they are just super annoying",
+  "specifics": [
+    "they need to be woken up every morning or they will not get to school on time, they dont care what we are currently doing if they need something, when we talk about our kids its never the annoying stuff"
+  ],
+  "audience": "parents",
+  "form": "short bit",
+  "banned": [
+    "Kids ask 'why?' four hundred times in a row until you snap",
+    "You can't even go to the bathroom alone; there are tiny fingers under the door",
+    "Bedtime takes three hours: one more glass of water, one more story, one more hug",
+    "Wine o'clock: mom needs her big glass to survive the day",
+    "Before kids I was a person; now I'm a snack dispenser and Uber driver",
+    "Kids are tiny drunk people: they fall over, cry, and yell nonsense",
+    "Stepping on a LEGO barefoot in the dark",
+    "They hate dinner but will happily eat a crayon or something off the floor",
+    "Are we there yet? on every car ride",
+    "Social media parents post the perfect family photo while the real moment was a meltdown"
+  ],
+  "handles": [
+    "the morning wake-up",
+    "the curated kid brag"
+  ],
+  "associations": {
+    "the morning wake-up": [
+      "second wake-up, same kid",
+      "opening the blinds like a threat",
+      "\"five more minutes\" negotiations",
+      "pulling the comforter off",
+      "the 6:45 alarm you set for them",
+      "standing in the doorway saying their full name",
+      "cold washcloth on the face",
+      "Alexa playing music nobody asked for",
+      "school bus brakes hissing outside",
+      "Eggo waffle going cold on the plate",
+      "one sock found, one sock missing",
+      "permission slip due today, unsigned",
+      "hair like a raccoon slept there",
+      "they slept in yesterday's hoodie",
+      "tardy slip from the front office",
+      "\"I'm UP\" while fully horizontal",
+      "you're up since 5:30, unthanked",
+      "lights on, kid face-down anyway",
+      "\"Why didn't you wake me up earlier?\"",
+      "the yelling-up-the-stairs voice"
+    ],
+    "the curated kid brag": [
+      "Christmas card year-in-review letter",
+      "\"She's reading above grade level\"",
+      "Honor roll bumper sticker",
+      "Star Student of the Week",
+      "\"He's just so curious\"",
+      "\"She's very spirited\"",
+      "\"Strong-willed\" as a compliment",
+      "Carpool line small talk",
+      "Soccer sideline folding chair chat",
+      "\"He's an old soul\"",
+      "Gifted program test results",
+      "Grandma's fridge magnet gallery",
+      "Third wake-up call at 6:52",
+      "\"Mom. Mom. Mom.\" mid-phone call",
+      "Parent-teacher conference highlight reel"
+    ]
+  },
+  "starred": [
+    "second wake-up, same kid",
+    "the 6:45 alarm you set for them",
+    "standing in the doorway saying their full name",
+    "Eggo waffle going cold on the plate",
+    "the yelling-up-the-stairs voice",
+    "Honor roll bumper sticker",
+    "\"He's just so curious\"",
+    "\"He's an old soul\""
+  ],
+  "setups": [
+    {
+      "setup": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. So technically, it's working.",
+      "target_assumption": "A kid's alarm exists to wake the kid, and the parent is just admitting a small favor.",
+      "connector": "working",
+      "reinterpretations": [
+        "The alarm works perfectly. It was always my alarm, and he's simply the room it's kept in.",
+        "It works the way a smoke detector works. It alerts the adult, and the kid stays on fire.",
+        "It works because its real job is to start a 7-minute countdown to me standing in the doorway saying his full name."
+      ]
+    },
+    {
+      "setup": "We have an honor roll bumper sticker on the minivan.",
+      "target_assumption": "The parent is proud, and the kid earned it through academic excellence.",
+      "connector": "honor roll",
+      "reinterpretations": [
+        "The honor roll is for whoever got him to school before the bell, and that's me. I earned it on the stairs at 6:52.",
+        "It's the only thing on that van that shows up on time every day.",
+        "The sticker is all anyone sees. Nobody sees the tardy slip from the front office stuck to the inside of the visor."
+      ]
+    },
+    {
+      "setup": "At the parent-teacher conference, his teacher smiled and said, 'He's just so curious.'",
+      "target_assumption": "Curious is a compliment. The kid loves learning and asks good questions.",
+      "connector": "curious",
+      "reinterpretations": [
+        "She means the way a raccoon is curious. He gets into everything and leaves it on the floor.",
+        "It's teacher code. She's been interrupted mid-sentence by 'Mrs. Patel. Mrs. Patel. Mrs. Patel.' too, and this is how she's allowed to say it.",
+        "It's curious the way a medical case is curious: 'We've never seen a boy stay horizontal through three wake-ups.'"
+      ]
+    },
+    {
+      "setup": "My mother-in-law says he's an old soul.",
+      "target_assumption": "The kid is wise, mature, and emotionally deep beyond his years.",
+      "connector": "old soul",
+      "reinterpretations": [
+        "She's right. He can't get out of bed without help, he won't eat what's on his plate, and he only calls out when he needs something.",
+        "Old like a retiree. He sleeps until whenever, wears yesterday's hoodie, and asks why nobody told him what time it was.",
+        "She only sees him for two hours on Sundays. Old souls are a lot easier to love when somebody else does the 6:45 shift."
+      ]
+    },
+    {
+      "setup": "By the second wake-up, I switch to the yelling-up-the-stairs voice. Every parent has one. You'd never use it at the soccer sideline.",
+      "target_assumption": "It's an embarrassing private parenting moment that stays inside the house.",
+      "connector": "never use it at the soccer sideline",
+      "reinterpretations": [
+        "The sideline is where I use the other voice, the 'she's very spirited' voice. The one that lies.",
+        "I don't have to use it at the sideline. Every parent in those folding chairs already heard it at 6:50 through their kitchen window.",
+        "If I used the stairs voice in the Christmas letter, it would just say his name in all caps, followed by 'THE EGGO IS COLD.'"
+      ]
+    }
+  ],
+  "chosen_setup": {
+    "setup": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. So technically, it's working.",
+    "target_assumption": "A kid's alarm exists to wake the kid, and the parent is just admitting a small favor.",
+    "connector": "working",
+    "reinterpretations": [
+      "The alarm works perfectly. It was always my alarm, and he's simply the room it's kept in.",
+      "It works the way a smoke detector works. It alerts the adult, and the kid stays on fire.",
+      "It works because its real job is to start a 7-minute countdown to me standing in the doorway saying his full name."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. So technically, it's working. It's my alarm. He's just the room I keep it in.",
+      "mechanism": "reinterpretation",
+      "round": 1,
+      "rating": 2
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. It works like a smoke detector. It alerts the adult. The kid stays on fire.",
+      "mechanism": "reinterpretation",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. So it's working. Its job was never to wake him. Its job is to start the seven-minute countdown to me in his doorway saying his middle name.",
+      "mechanism": "reinterpretation",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. So technically it's working. It's a baby monitor, but for whether I've given up yet.",
+      "mechanism": "reinterpretation",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it from the kitchen. I hear it from the shower. My neighbor hears it. His dog hears it. The kid has a dream where a duck honks politely.",
+      "mechanism": "exaggeration",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. It's an air raid siren now. A town in Ohio evacuated. He rolled over and said, \"Five more minutes,\" to a fireman.",
+      "mechanism": "exaggeration",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. I've had it go off 4,000 mornings. He's heard it twice, and one of those was a dream about an alarm.",
+      "mechanism": "exaggeration",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. It's not his alarm clock. I'm his alarm clock. The phone is my alarm clock for being his alarm clock.",
+      "mechanism": "reversal",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. Basically I work for him. Unpaid, no benefits, and every morning the boss comes in at 7:20 and complains about the waffle.",
+      "mechanism": "reversal",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. Sleeps right through it. But if I open a bag of Doritos three floors down, he's standing behind me before the bag finishes crinkling.",
+      "mechanism": "reversal",
+      "round": 1,
+      "rating": 2
+    },
+    {
+      "text": "My son has a 6:45 alarm. Can't hear it. Can't hear me. But when I'm finally sitting on the toilet with my phone, his ears could pick up a whisper from a submarine.",
+      "mechanism": "reversal",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. It's been working so well that the snooze button on my phone is worn smooth and his is still shiny.",
+      "mechanism": "specificity",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. The ringtone is called \"Radar.\" I picked it in 2019. I hear it at the grocery store and I start walking up the stairs.",
+      "mechanism": "specificity",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. By 7:12 his Eggo is cold, his bus is at the Hendersons', and I've used his full name, his middle name, and the name of the lawyer I'll call.",
+      "mechanism": "specificity",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. 6:45, the alarm. 6:52, the second wake-up. 7:03, the voice I last used on a guy who rear-ended me.",
+      "mechanism": "rule of three",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. I tried a gentle chime, a sunrise lamp, and opening his door just to stand there and breathe like his conscience.",
+      "mechanism": "rule of three",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. Every morning it says the same thing: \"Beep beep beep. Hey, Dad. Not you, I know. Can you get him?\"",
+      "mechanism": "act-out",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. I go to his doorway with the yelling-up-the-stairs voice, except I'm already upstairs. So it's just yelling. \"[FULL NAME]. The BUS. Is a REAL THING.\"",
+      "mechanism": "act-out",
+      "round": 1,
+      "rating": 2
+    },
+    {
+      "text": "My son has a 6:45 alarm. Second wake-up, same kid. \"I'm UP.\" He's not up. That's a recording he does in his sleep, like a hostage.",
+      "mechanism": "act-out",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I walk in. I pull back the covers. I gently whisper, \"Good morning, sweetheart,\" and then I go back to bed, because it's Saturday and I just like reminding him how it feels.",
+      "mechanism": "misdirection",
+      "round": 1,
+      "rating": 2
+    },
+    {
+      "text": "My son has a 6:45 alarm, a gold-star chart, and an honor roll bumper sticker. Two of those wake up on time, and neither is a person.",
+      "mechanism": "misdirection",
+      "round": 1,
+      "rating": 0
+    },
+    {
+      "text": "My son has a 6:45 alarm. When people ask about him, I say, \"He's an old soul.\" Meaning he's impossible to wake and he yells at me about the thermostat.",
+      "mechanism": "link",
+      "round": 1,
+      "rating": 2
+    },
+    {
+      "text": "My son has a 6:45 alarm. Other parents say, \"He's just so curious.\" Mine's curious too. Every morning he's curious how many times I'll come back.",
+      "mechanism": "link",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. We got an honor roll bumper sticker. I want one that says \"My Child Was Woken Up Four Times So He Could Be On This Honor Roll.\"",
+      "mechanism": "link",
+      "round": 1,
+      "rating": 1
+    },
+    {
+      "text": "My son has a 6:45 alarm. I set it. I hear it. I turn it off. At the school pickup line I tell the other moms, \"He's so independent.\" He is. He's independent of the clock.",
+      "mechanism": "link",
+      "round": 1,
+      "rating": 1
+    }
+  ],
+  "rounds": 1,
+  "final": "6:45, his alarm screams. My son doesn't move. 6:46, I open Doritos three floors down. He's behind me, asking if they're Nacho Cheese.",
+  "started": "2026-12-04T07:40:46"
+}
